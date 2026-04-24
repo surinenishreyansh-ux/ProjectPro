@@ -1,13 +1,14 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 
-import Home from "./pages/Home";
-import Client from "./pages/Client";
-import AI from "./pages/AI";
-import Workflow from "./pages/Workflow";
-import ClientSignUp from "./pages/ClientSignUp";
-import Studio from "./pages/Studio";
-import StudioSignUp from "./pages/StudioSignUp";
+import Home from "./Home.jsx";
+import Workflow from "./Workflow.jsx";
+import ClientSignUp from "./ClientSignUp.jsx";
+import Studio from "./Studio.jsx";
+import StudioSignUp from "./StudioSignUp.jsx";
+import AI from "./AI.jsx";
+import Client from "./Client.jsx";
+import Navbar from "./Navbar.jsx";
 
 export default function App() {
   return (
