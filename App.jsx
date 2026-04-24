@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
 
 import Home from "./Home.jsx";
 import Workflow from "./Workflow.jsx";
